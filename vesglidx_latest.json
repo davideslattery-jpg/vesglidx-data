@@ -1,22 +1,22 @@
 {
   "index_name": "Verde ESG Leaders Index",
   "ticker": "VESGLIDX",
-  "as_of_date": "2026-12-01",
-  "index_value": 1052.68,
-  "daily_change_pct": 0.149,
-  "ytd_return_pct": 5.27,
-  "since_inception_return_pct": 5.27,
+  "as_of_date": "2026-12-02",
+  "index_value": 1061.56,
+  "daily_change_pct": 0.843,
+  "ytd_return_pct": 6.16,
+  "since_inception_return_pct": 6.16,
   "base_value": 1000.0,
   "inception_date": "2026-07-01",
   "constituent_count": 95,
   "last_rebalance_date": "2026-10-01",
-  "updated_at": "2026-12-02T11:16:44.150390",
+  "updated_at": "2026-12-02T22:51:34.588329",
   "benchmark": {
     "name": "S&P 500 (price return)",
     "ticker": "^GSPC",
-    "as_of_date": "2026-12-01",
-    "close": 7404.2,
-    "rebased_value": 989.44,
-    "since_inception_return_pct": -1.06
+    "as_of_date": "2026-12-02",
+    "close": 7401.26,
+    "rebased_value": 989.05,
+    "since_inception_return_pct": -1.1
   }
 }
