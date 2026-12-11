@@ -1,11 +1,11 @@
 {
   "index_name": "Verde ESG Market Neutral Index",
   "ticker": "VESGMNX",
-  "as_of_date": "2026-12-09",
-  "index_value": 1010.54,
-  "daily_change_pct": -0.67,
-  "ytd_return_pct": 1.05,
-  "since_inception_return_pct": 1.05,
+  "as_of_date": "2026-12-10",
+  "index_value": 1003.41,
+  "daily_change_pct": -0.706,
+  "ytd_return_pct": 0.34,
+  "since_inception_return_pct": 0.34,
   "base_value": 1000.0,
   "inception_date": "2026-10-08",
   "long_count": 108,
@@ -13,10 +13,10 @@
   "hedge_ratio": 0.876886,
   "beta_long": 0.7866,
   "beta_short": 0.897,
-  "long_leg_return_since_rebalance_pct": 3.25,
-  "short_leg_return_since_rebalance_pct": 2.51,
+  "long_leg_return_since_rebalance_pct": 0.27,
+  "short_leg_return_since_rebalance_pct": -0.08,
   "last_rebalance_date": "2026-10-08",
   "scores_as_of": "2026-09-30",
   "methodology": "VESGMNX-M-V1",
-  "updated_at": "2026-12-10T03:36:24.200734"
+  "updated_at": "2026-12-11T06:09:20.861443"
 }
