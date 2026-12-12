@@ -359,6 +359,14 @@
       "long_leg": 1.002749,
       "short_leg": 0.999243,
       "rebalanced": false
+    },
+    {
+      "date": "2026-12-11",
+      "index_value": 1003.7368,
+      "daily_return_pct": 0.0322,
+      "long_leg": 1.00288,
+      "short_leg": 0.999023,
+      "rebalanced": false
     }
   ],
   "metadata": {
