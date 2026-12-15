@@ -1,6 +1,6 @@
 {
   "index": "VESGLIDX",
-  "as_of_date": "2026-12-11",
+  "as_of_date": "2026-12-14",
   "last_rebalance_date": "2026-10-01",
   "count": 95,
   "constituents": [
@@ -10,7 +10,7 @@
       "sector": "Communication Services",
       "verde_esg_score": 88.29,
       "target_weight_pct": 10.0,
-      "current_weight_pct": 9.5837
+      "current_weight_pct": 9.3123
     },
     {
       "ticker": "V",
@@ -18,7 +18,7 @@
       "sector": "Financials",
       "verde_esg_score": 99.44,
       "target_weight_pct": 7.2848,
-      "current_weight_pct": 8.7986
+      "current_weight_pct": 8.9006
     },
     {
       "ticker": "MA",
@@ -26,7 +26,7 @@
       "sector": "Financials",
       "verde_esg_score": 89.63,
       "target_weight_pct": 4.7207,
-      "current_weight_pct": 5.7453
+      "current_weight_pct": 5.7803
     },
     {
       "ticker": "ABBV",
@@ -34,7 +34,7 @@
       "sector": "Health Care",
       "verde_esg_score": 89.15,
       "target_weight_pct": 4.4997,
-      "current_weight_pct": 5.0951
+      "current_weight_pct": 5.0881
     },
     {
       "ticker": "NVDA",
@@ -42,7 +42,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 87.2,
       "target_weight_pct": 7.4061,
-      "current_weight_pct": 4.141
+      "current_weight_pct": 4.0673
     },
     {
       "ticker": "HD",
@@ -50,7 +50,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 93.57,
       "target_weight_pct": 2.8903,
-      "current_weight_pct": 3.5838
+      "current_weight_pct": 3.5643
     },
     {
       "ticker": "PM",
@@ -58,7 +58,7 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 96.76,
       "target_weight_pct": 3.1546,
-      "current_weight_pct": 3.045
+      "current_weight_pct": 3.1287
     },
     {
       "ticker": "NFLX",
@@ -66,7 +66,7 @@
       "sector": "Communication Services",
       "verde_esg_score": 93.57,
       "target_weight_pct": 2.9615,
-      "current_weight_pct": 2.7342
+      "current_weight_pct": 2.6595
     },
     {
       "ticker": "PANW",
@@ -74,7 +74,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 97.79,
       "target_weight_pct": 2.3107,
-      "current_weight_pct": 2.596
+      "current_weight_pct": 2.5725
     },
     {
       "ticker": "TMO",
@@ -82,15 +82,7 @@
       "sector": "Health Care",
       "verde_esg_score": 87.01,
       "target_weight_pct": 2.3755,
-      "current_weight_pct": 2.4738
-    },
-    {
-      "ticker": "AXP",
-      "name": "American Express",
-      "sector": "Financials",
-      "verde_esg_score": 91.83,
-      "target_weight_pct": 2.0474,
-      "current_weight_pct": 2.0616
+      "current_weight_pct": 2.5105
     },
     {
       "ticker": "MCD",
@@ -98,7 +90,15 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 92.7,
       "target_weight_pct": 1.6558,
-      "current_weight_pct": 2.0515
+      "current_weight_pct": 2.1061
+    },
+    {
+      "ticker": "AXP",
+      "name": "American Express",
+      "sector": "Financials",
+      "verde_esg_score": 91.83,
+      "target_weight_pct": 2.0474,
+      "current_weight_pct": 2.0861
     },
     {
       "ticker": "VZ",
@@ -106,15 +106,7 @@
       "sector": "Communication Services",
       "verde_esg_score": 91.4,
       "target_weight_pct": 1.9032,
-      "current_weight_pct": 2.0081
-    },
-    {
-      "ticker": "UNP",
-      "name": "Union Pacific Corporation",
-      "sector": "Industrials",
-      "verde_esg_score": 90.9,
-      "target_weight_pct": 1.6095,
-      "current_weight_pct": 1.7139
+      "current_weight_pct": 2.0606
     },
     {
       "ticker": "DHR",
@@ -122,7 +114,15 @@
       "sector": "Health Care",
       "verde_esg_score": 94.04,
       "target_weight_pct": 1.6014,
-      "current_weight_pct": 1.7021
+      "current_weight_pct": 1.7341
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific Corporation",
+      "sector": "Industrials",
+      "verde_esg_score": 90.9,
+      "target_weight_pct": 1.6095,
+      "current_weight_pct": 1.7221
     },
     {
       "ticker": "T",
@@ -130,7 +130,7 @@
       "sector": "Communication Services",
       "verde_esg_score": 91.4,
       "target_weight_pct": 1.6722,
-      "current_weight_pct": 1.5693
+      "current_weight_pct": 1.5915
     },
     {
       "ticker": "SPGI",
@@ -138,7 +138,7 @@
       "sector": "Financials",
       "verde_esg_score": 96.06,
       "target_weight_pct": 1.2153,
-      "current_weight_pct": 1.4574
+      "current_weight_pct": 1.4342
     },
     {
       "ticker": "DELL",
@@ -146,7 +146,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 97.38,
       "target_weight_pct": 2.4303,
-      "current_weight_pct": 1.3658
+      "current_weight_pct": 1.3739
     },
     {
       "ticker": "PLD",
@@ -154,7 +154,7 @@
       "sector": "Real Estate",
       "verde_esg_score": 95.71,
       "target_weight_pct": 1.3177,
-      "current_weight_pct": 1.3036
+      "current_weight_pct": 1.3404
     },
     {
       "ticker": "BKNG",
@@ -162,7 +162,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 96.96,
       "target_weight_pct": 1.3254,
-      "current_weight_pct": 1.3012
+      "current_weight_pct": 1.284
     },
     {
       "ticker": "MO",
@@ -170,7 +170,7 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 87.03,
       "target_weight_pct": 1.0705,
-      "current_weight_pct": 1.2205
+      "current_weight_pct": 1.2447
     },
     {
       "ticker": "ETN",
@@ -178,23 +178,7 @@
       "sector": "Industrials",
       "verde_esg_score": 88.52,
       "target_weight_pct": 1.6064,
-      "current_weight_pct": 1.1912
-    },
-    {
-      "ticker": "BMY",
-      "name": "Bristol Myers Squibb",
-      "sector": "Health Care",
-      "verde_esg_score": 86.36,
-      "target_weight_pct": 1.2034,
-      "current_weight_pct": 1.1871
-    },
-    {
-      "ticker": "QCOM",
-      "name": "Qualcomm",
-      "sector": "Information Technology",
-      "verde_esg_score": 94.65,
-      "target_weight_pct": 1.341,
-      "current_weight_pct": 1.1603
+      "current_weight_pct": 1.196
     },
     {
       "ticker": "MDT",
@@ -202,7 +186,23 @@
       "sector": "Health Care",
       "verde_esg_score": 87.08,
       "target_weight_pct": 1.0498,
-      "current_weight_pct": 1.1224
+      "current_weight_pct": 1.1629
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "sector": "Information Technology",
+      "verde_esg_score": 94.65,
+      "target_weight_pct": 1.341,
+      "current_weight_pct": 1.1205
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
+      "sector": "Health Care",
+      "verde_esg_score": 86.36,
+      "target_weight_pct": 1.2034,
+      "current_weight_pct": 1.1018
     },
     {
       "ticker": "PH",
@@ -210,7 +210,7 @@
       "sector": "Industrials",
       "verde_esg_score": 82.66,
       "target_weight_pct": 1.0915,
-      "current_weight_pct": 1.0701
+      "current_weight_pct": 1.0818
     },
     {
       "ticker": "MRSH",
@@ -218,7 +218,7 @@
       "sector": "Financials",
       "verde_esg_score": 96.06,
       "target_weight_pct": 0.8496,
-      "current_weight_pct": 1.0541
+      "current_weight_pct": 1.055
     },
     {
       "ticker": "NEM",
@@ -226,7 +226,7 @@
       "sector": "Materials",
       "verde_esg_score": 82.06,
       "target_weight_pct": 1.0887,
-      "current_weight_pct": 1.0394
+      "current_weight_pct": 1.0073
     },
     {
       "ticker": "CMCSA",
@@ -234,7 +234,7 @@
       "sector": "Communication Services",
       "verde_esg_score": 91.4,
       "target_weight_pct": 0.7691,
-      "current_weight_pct": 0.9463
+      "current_weight_pct": 0.9491
     },
     {
       "ticker": "MCO",
@@ -242,7 +242,7 @@
       "sector": "Financials",
       "verde_esg_score": 99.44,
       "target_weight_pct": 0.8523,
-      "current_weight_pct": 0.9159
+      "current_weight_pct": 0.9146
     },
     {
       "ticker": "MRNA",
@@ -250,7 +250,7 @@
       "sector": "Health Care",
       "verde_esg_score": 87.98,
       "target_weight_pct": 0.7267,
-      "current_weight_pct": 0.9153
+      "current_weight_pct": 0.8962
     },
     {
       "ticker": "TT",
@@ -258,7 +258,7 @@
       "sector": "Industrials",
       "verde_esg_score": 90.43,
       "target_weight_pct": 0.9844,
-      "current_weight_pct": 0.8691
+      "current_weight_pct": 0.8716
     },
     {
       "ticker": "ECL",
@@ -266,7 +266,7 @@
       "sector": "Materials",
       "verde_esg_score": 90.69,
       "target_weight_pct": 0.7618,
-      "current_weight_pct": 0.8615
+      "current_weight_pct": 0.8696
     },
     {
       "ticker": "CSX",
@@ -274,15 +274,7 @@
       "sector": "Industrials",
       "verde_esg_score": 86.61,
       "target_weight_pct": 0.8167,
-      "current_weight_pct": 0.8592
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet",
-      "sector": "Information Technology",
-      "verde_esg_score": 91.36,
-      "target_weight_pct": 0.8693,
-      "current_weight_pct": 0.8523
+      "current_weight_pct": 0.8616
     },
     {
       "ticker": "ACN",
@@ -290,7 +282,15 @@
       "sector": "Information Technology",
       "verde_esg_score": 93.63,
       "target_weight_pct": 0.7482,
-      "current_weight_pct": 0.8523
+      "current_weight_pct": 0.8456
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "Information Technology",
+      "verde_esg_score": 91.36,
+      "target_weight_pct": 0.8693,
+      "current_weight_pct": 0.8399
     },
     {
       "ticker": "EMR",
@@ -298,7 +298,7 @@
       "sector": "Industrials",
       "verde_esg_score": 85.17,
       "target_weight_pct": 0.8073,
-      "current_weight_pct": 0.7955
+      "current_weight_pct": 0.8062
     },
     {
       "ticker": "WDC",
@@ -306,7 +306,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 89.26,
       "target_weight_pct": 1.069,
-      "current_weight_pct": 0.7109
+      "current_weight_pct": 0.7475
     },
     {
       "ticker": "FDX",
@@ -314,7 +314,7 @@
       "sector": "Industrials",
       "verde_esg_score": 90.9,
       "target_weight_pct": 0.6646,
-      "current_weight_pct": 0.6975
+      "current_weight_pct": 0.6984
     },
     {
       "ticker": "NSC",
@@ -322,7 +322,7 @@
       "sector": "Industrials",
       "verde_esg_score": 86.61,
       "target_weight_pct": 0.6601,
-      "current_weight_pct": 0.6904
+      "current_weight_pct": 0.6915
     },
     {
       "ticker": "NDAQ",
@@ -330,7 +330,7 @@
       "sector": "Financials",
       "verde_esg_score": 96.06,
       "target_weight_pct": 0.5393,
-      "current_weight_pct": 0.6629
+      "current_weight_pct": 0.6599
     },
     {
       "ticker": "AON",
@@ -338,7 +338,7 @@
       "sector": "Financials",
       "verde_esg_score": 78.33,
       "target_weight_pct": 0.4969,
-      "current_weight_pct": 0.5862
+      "current_weight_pct": 0.5871
     },
     {
       "ticker": "ADBE",
@@ -346,7 +346,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 93.63,
       "target_weight_pct": 0.6409,
-      "current_weight_pct": 0.559
+      "current_weight_pct": 0.5583
     },
     {
       "ticker": "CDNS",
@@ -354,7 +354,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 90.26,
       "target_weight_pct": 0.5925,
-      "current_weight_pct": 0.5135
+      "current_weight_pct": 0.5297
     },
     {
       "ticker": "NOW",
@@ -362,15 +362,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 91.36,
       "target_weight_pct": 0.9111,
-      "current_weight_pct": 0.5057
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill",
-      "sector": "Consumer Discretionary",
-      "verde_esg_score": 90.53,
-      "target_weight_pct": 0.3952,
-      "current_weight_pct": 0.4952
+      "current_weight_pct": 0.529
     },
     {
       "ticker": "INTU",
@@ -378,7 +370,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 93.63,
       "target_weight_pct": 0.4927,
-      "current_weight_pct": 0.4894
+      "current_weight_pct": 0.4933
     },
     {
       "ticker": "PYPL",
@@ -386,7 +378,7 @@
       "sector": "Financials",
       "verde_esg_score": 93.01,
       "target_weight_pct": 0.4576,
-      "current_weight_pct": 0.4844
+      "current_weight_pct": 0.4811
     },
     {
       "ticker": "WAT",
@@ -394,7 +386,7 @@
       "sector": "Health Care",
       "verde_esg_score": 91.81,
       "target_weight_pct": 0.433,
-      "current_weight_pct": 0.4746
+      "current_weight_pct": 0.4801
     },
     {
       "ticker": "IQV",
@@ -402,23 +394,15 @@
       "sector": "Health Care",
       "verde_esg_score": 98.21,
       "target_weight_pct": 0.4731,
-      "current_weight_pct": 0.4697
+      "current_weight_pct": 0.4775
     },
     {
-      "ticker": "EBAY",
-      "name": "eBay Inc.",
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
       "sector": "Consumer Discretionary",
-      "verde_esg_score": 87.35,
-      "target_weight_pct": 0.4506,
-      "current_weight_pct": 0.455
-    },
-    {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "sector": "Financials",
-      "verde_esg_score": 89.29,
-      "target_weight_pct": 0.3804,
-      "current_weight_pct": 0.4521
+      "verde_esg_score": 90.53,
+      "target_weight_pct": 0.3952,
+      "current_weight_pct": 0.4727
     },
     {
       "ticker": "ROK",
@@ -426,7 +410,23 @@
       "sector": "Industrials",
       "verde_esg_score": 97.18,
       "target_weight_pct": 0.5112,
-      "current_weight_pct": 0.4516
+      "current_weight_pct": 0.4536
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "sector": "Financials",
+      "verde_esg_score": 89.29,
+      "target_weight_pct": 0.3804,
+      "current_weight_pct": 0.4524
+    },
+    {
+      "ticker": "EBAY",
+      "name": "eBay Inc.",
+      "sector": "Consumer Discretionary",
+      "verde_esg_score": 87.35,
+      "target_weight_pct": 0.4506,
+      "current_weight_pct": 0.4519
     },
     {
       "ticker": "VEEV",
@@ -434,7 +434,7 @@
       "sector": "Health Care",
       "verde_esg_score": 87.61,
       "target_weight_pct": 0.4387,
-      "current_weight_pct": 0.4168
+      "current_weight_pct": 0.4233
     },
     {
       "ticker": "MET",
@@ -442,15 +442,7 @@
       "sector": "Financials",
       "verde_esg_score": 66.06,
       "target_weight_pct": 0.431,
-      "current_weight_pct": 0.4102
-    },
-    {
-      "ticker": "XYZ",
-      "name": "Block, Inc.",
-      "sector": "Financials",
-      "verde_esg_score": 82.86,
-      "target_weight_pct": 0.397,
-      "current_weight_pct": 0.4051
+      "current_weight_pct": 0.4124
     },
     {
       "ticker": "EL",
@@ -458,7 +450,15 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 89.74,
       "target_weight_pct": 0.3297,
-      "current_weight_pct": 0.4039
+      "current_weight_pct": 0.4069
+    },
+    {
+      "ticker": "XYZ",
+      "name": "Block, Inc.",
+      "sector": "Financials",
+      "verde_esg_score": 82.86,
+      "target_weight_pct": 0.397,
+      "current_weight_pct": 0.4036
     },
     {
       "ticker": "CARR",
@@ -466,7 +466,7 @@
       "sector": "Industrials",
       "verde_esg_score": 86.4,
       "target_weight_pct": 0.427,
-      "current_weight_pct": 0.3927
+      "current_weight_pct": 0.4001
     },
     {
       "ticker": "CBRE",
@@ -474,7 +474,7 @@
       "sector": "Real Estate",
       "verde_esg_score": 89.68,
       "target_weight_pct": 0.3633,
-      "current_weight_pct": 0.3804
+      "current_weight_pct": 0.3764
     },
     {
       "ticker": "GEHC",
@@ -482,7 +482,7 @@
       "sector": "Health Care",
       "verde_esg_score": 94.26,
       "target_weight_pct": 0.3061,
-      "current_weight_pct": 0.3797
+      "current_weight_pct": 0.3756
     },
     {
       "ticker": "HSY",
@@ -490,23 +490,7 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 83.07,
       "target_weight_pct": 0.2878,
-      "current_weight_pct": 0.3285
-    },
-    {
-      "ticker": "IR",
-      "name": "Ingersoll Rand",
-      "sector": "Industrials",
-      "verde_esg_score": 89.29,
-      "target_weight_pct": 0.2854,
-      "current_weight_pct": 0.3265
-    },
-    {
-      "ticker": "UAL",
-      "name": "United Airlines Holdings",
-      "sector": "Industrials",
-      "verde_esg_score": 81.8,
-      "target_weight_pct": 0.3184,
-      "current_weight_pct": 0.3264
+      "current_weight_pct": 0.3303
     },
     {
       "ticker": "LITE",
@@ -514,7 +498,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 93.63,
       "target_weight_pct": 0.5823,
-      "current_weight_pct": 0.324
+      "current_weight_pct": 0.3284
     },
     {
       "ticker": "ILMN",
@@ -522,7 +506,23 @@
       "sector": "Health Care",
       "verde_esg_score": 91.56,
       "target_weight_pct": 0.4164,
-      "current_weight_pct": 0.3151
+      "current_weight_pct": 0.3228
+    },
+    {
+      "ticker": "IR",
+      "name": "Ingersoll Rand",
+      "sector": "Industrials",
+      "verde_esg_score": 89.29,
+      "target_weight_pct": 0.2854,
+      "current_weight_pct": 0.3216
+    },
+    {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "sector": "Industrials",
+      "verde_esg_score": 81.8,
+      "target_weight_pct": 0.3184,
+      "current_weight_pct": 0.318
     },
     {
       "ticker": "LH",
@@ -530,15 +530,7 @@
       "sector": "Health Care",
       "verde_esg_score": 88.97,
       "target_weight_pct": 0.2421,
-      "current_weight_pct": 0.304
-    },
-    {
-      "ticker": "KHC",
-      "name": "Kraft Heinz",
-      "sector": "Consumer Staples",
-      "verde_esg_score": 85.05,
-      "target_weight_pct": 0.2519,
-      "current_weight_pct": 0.2789
+      "current_weight_pct": 0.3059
     },
     {
       "ticker": "VRSK",
@@ -546,7 +538,15 @@
       "sector": "Industrials",
       "verde_esg_score": 92.51,
       "target_weight_pct": 0.2186,
-      "current_weight_pct": 0.2773
+      "current_weight_pct": 0.282
+    },
+    {
+      "ticker": "KHC",
+      "name": "Kraft Heinz",
+      "sector": "Consumer Staples",
+      "verde_esg_score": 85.05,
+      "target_weight_pct": 0.2519,
+      "current_weight_pct": 0.2806
     },
     {
       "ticker": "OTIS",
@@ -554,7 +554,7 @@
       "sector": "Industrials",
       "verde_esg_score": 90.9,
       "target_weight_pct": 0.2433,
-      "current_weight_pct": 0.271
+      "current_weight_pct": 0.2702
     },
     {
       "ticker": "LVS",
@@ -562,7 +562,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 90.53,
       "target_weight_pct": 0.2423,
-      "current_weight_pct": 0.253
+      "current_weight_pct": 0.2543
     },
     {
       "ticker": "CHD",
@@ -570,7 +570,7 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 84.38,
       "target_weight_pct": 0.2057,
-      "current_weight_pct": 0.2469
+      "current_weight_pct": 0.2467
     },
     {
       "ticker": "TPR",
@@ -578,15 +578,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 89.46,
       "target_weight_pct": 0.2232,
-      "current_weight_pct": 0.2291
-    },
-    {
-      "ticker": "PPG",
-      "name": "PPG Industries",
-      "sector": "Materials",
-      "verde_esg_score": 75.27,
-      "target_weight_pct": 0.1904,
-      "current_weight_pct": 0.2219
+      "current_weight_pct": 0.2327
     },
     {
       "ticker": "XYL",
@@ -594,7 +586,15 @@
       "sector": "Industrials",
       "verde_esg_score": 89.42,
       "target_weight_pct": 0.2296,
-      "current_weight_pct": 0.2213
+      "current_weight_pct": 0.2212
+    },
+    {
+      "ticker": "PPG",
+      "name": "PPG Industries",
+      "sector": "Materials",
+      "verde_esg_score": 75.27,
+      "target_weight_pct": 0.1904,
+      "current_weight_pct": 0.2185
     },
     {
       "ticker": "CIEN",
@@ -602,7 +602,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 91.36,
       "target_weight_pct": 0.32,
-      "current_weight_pct": 0.2076
+      "current_weight_pct": 0.2164
     },
     {
       "ticker": "NTRS",
@@ -610,7 +610,7 @@
       "sector": "Financials",
       "verde_esg_score": 66.06,
       "target_weight_pct": 0.2226,
-      "current_weight_pct": 0.2056
+      "current_weight_pct": 0.2058
     },
     {
       "ticker": "BR",
@@ -618,7 +618,7 @@
       "sector": "Industrials",
       "verde_esg_score": 81.45,
       "target_weight_pct": 0.1607,
-      "current_weight_pct": 0.1988
+      "current_weight_pct": 0.1982
     },
     {
       "ticker": "SBAC",
@@ -634,7 +634,7 @@
       "sector": "Utilities",
       "verde_esg_score": 71.58,
       "target_weight_pct": 0.1923,
-      "current_weight_pct": 0.1948
+      "current_weight_pct": 0.196
     },
     {
       "ticker": "BBY",
@@ -642,23 +642,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 86.27,
       "target_weight_pct": 0.1723,
-      "current_weight_pct": 0.1939
-    },
-    {
-      "ticker": "AMCR",
-      "name": "Amcor",
-      "sector": "Materials",
-      "verde_esg_score": 84.75,
-      "target_weight_pct": 0.1792,
-      "current_weight_pct": 0.1852
-    },
-    {
-      "ticker": "EFX",
-      "name": "Equifax",
-      "sector": "Industrials",
-      "verde_esg_score": 82.81,
-      "target_weight_pct": 0.1448,
-      "current_weight_pct": 0.1845
+      "current_weight_pct": 0.1898
     },
     {
       "ticker": "ESS",
@@ -666,23 +650,23 @@
       "sector": "Real Estate",
       "verde_esg_score": 89.29,
       "target_weight_pct": 0.1809,
-      "current_weight_pct": 0.1824
+      "current_weight_pct": 0.1885
     },
     {
-      "ticker": "HAS",
-      "name": "Hasbro",
-      "sector": "Consumer Discretionary",
-      "verde_esg_score": 93.53,
-      "target_weight_pct": 0.1265,
-      "current_weight_pct": 0.1691
+      "ticker": "AMCR",
+      "name": "Amcor",
+      "sector": "Materials",
+      "verde_esg_score": 84.75,
+      "target_weight_pct": 0.1792,
+      "current_weight_pct": 0.185
     },
     {
-      "ticker": "HPQ",
-      "name": "HP Inc.",
-      "sector": "Information Technology",
-      "verde_esg_score": 90.15,
-      "target_weight_pct": 0.1836,
-      "current_weight_pct": 0.1641
+      "ticker": "EFX",
+      "name": "Equifax",
+      "sector": "Industrials",
+      "verde_esg_score": 82.81,
+      "target_weight_pct": 0.1448,
+      "current_weight_pct": 0.1823
     },
     {
       "ticker": "NRG",
@@ -690,7 +674,15 @@
       "sector": "Utilities",
       "verde_esg_score": 74.54,
       "target_weight_pct": 0.1619,
-      "current_weight_pct": 0.1636
+      "current_weight_pct": 0.171
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "verde_esg_score": 93.53,
+      "target_weight_pct": 0.1265,
+      "current_weight_pct": 0.1698
     },
     {
       "ticker": "BALL",
@@ -698,7 +690,15 @@
       "sector": "Materials",
       "verde_esg_score": 86.56,
       "target_weight_pct": 0.141,
-      "current_weight_pct": 0.1635
+      "current_weight_pct": 0.165
+    },
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "sector": "Information Technology",
+      "verde_esg_score": 90.15,
+      "target_weight_pct": 0.1836,
+      "current_weight_pct": 0.1611
     },
     {
       "ticker": "PTC",
@@ -706,7 +706,7 @@
       "sector": "Information Technology",
       "verde_esg_score": 93.63,
       "target_weight_pct": 0.1022,
-      "current_weight_pct": 0.1386
+      "current_weight_pct": 0.1406
     },
     {
       "ticker": "AVY",
@@ -714,7 +714,7 @@
       "sector": "Materials",
       "verde_esg_score": 85.02,
       "target_weight_pct": 0.1202,
-      "current_weight_pct": 0.1288
+      "current_weight_pct": 0.1275
     },
     {
       "ticker": "CLX",
@@ -722,7 +722,7 @@
       "sector": "Consumer Staples",
       "verde_esg_score": 83.32,
       "target_weight_pct": 0.0893,
-      "current_weight_pct": 0.127
+      "current_weight_pct": 0.1262
     },
     {
       "ticker": "CSGP",
@@ -730,7 +730,7 @@
       "sector": "Real Estate",
       "verde_esg_score": 87.61,
       "target_weight_pct": 0.1043,
-      "current_weight_pct": 0.1241
+      "current_weight_pct": 0.1202
     },
     {
       "ticker": "BXP",
@@ -738,7 +738,7 @@
       "sector": "Real Estate",
       "verde_esg_score": 89.29,
       "target_weight_pct": 0.1074,
-      "current_weight_pct": 0.1138
+      "current_weight_pct": 0.1141
     },
     {
       "ticker": "TECH",
@@ -746,7 +746,7 @@
       "sector": "Health Care",
       "verde_esg_score": 87.61,
       "target_weight_pct": 0.108,
-      "current_weight_pct": 0.1102
+      "current_weight_pct": 0.1117
     },
     {
       "ticker": "DECK",
@@ -754,7 +754,7 @@
       "sector": "Consumer Discretionary",
       "verde_esg_score": 90.53,
       "target_weight_pct": 0.1045,
-      "current_weight_pct": 0.1005
+      "current_weight_pct": 0.1024
     },
     {
       "ticker": "FRT",
@@ -762,7 +762,7 @@
       "sector": "Real Estate",
       "verde_esg_score": 87.79,
       "target_weight_pct": 0.0901,
-      "current_weight_pct": 0.0926
+      "current_weight_pct": 0.0941
     }
   ]
 }
